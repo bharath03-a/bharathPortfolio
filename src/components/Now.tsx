@@ -1,5 +1,5 @@
 /*
-  "Now" — a living section. Update the entries as things change.
+  "Now" - a living section. Update the entries as things change.
   Keep it factual: only what you're actually doing.
 */
 

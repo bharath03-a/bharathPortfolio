@@ -1,4 +1,4 @@
-# Bharath Velamala — Portfolio
+# Bharath Velamala - Portfolio
 
 This repository contains the source code for my personal portfolio built with React, Vite, TypeScript, Tailwind, and shadcn/ui.
 
@@ -17,9 +17,9 @@ This repository contains the source code for my personal portfolio built with Re
 
 ## Structure
 
-- `src/components` — UI components and sections
-- `src/pages` — routed pages
-- `public/` — static assets
+- `src/components` - UI components and sections
+- `src/pages` - routed pages
+- `public/` - static assets
 
 ## License
 

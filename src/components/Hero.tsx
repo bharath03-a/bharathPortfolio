@@ -28,7 +28,7 @@ const Hero = () => {
             <span className="flex items-center gap-1.5 text-green">
               <span className="h-1.5 w-1.5 rounded-full bg-green" /> currently
             </span>
-            <span className="text-ink">Data Engineer II</span>
+            <span className="text-ink">Data Engineer III</span>
             <span className="text-ink-faint">@ Centauri Health Solutions</span>
           </button>
 

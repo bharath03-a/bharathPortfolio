@@ -29,25 +29,25 @@ interface Education {
 const experiences: Experience[] = [
   {
     company: 'Centauri Health Solutions',
-    role: 'Data Engineer II',
+    role: 'Data Engineer III',
     location: 'Tempe, AZ',
-    period: '2025 — now',
+    period: '2025 - now',
     current: true,
     image: getAssetPath('/chs.png'),
     details:
-      'Architecting CLARION, a multi-tenant clinical data platform. End-to-end ETL pipelines with schema contracts and SCD Type 2 tracking over 1M+ weekly records, plus a streaming pipeline that ingests CDA XML and ZIP/PDF documents into FHIR bundles on Dataflow, and a Map-Reduce NER inference pipeline feeding AI-assisted medical coding.',
-    technologies: ['Apache Beam', 'Dataflow', 'BigQuery', 'FHIR', 'Spanner Graph', 'Gemini'],
+      'Own a fault-tolerant chart-extraction pipeline (encounter sectioning, NER, ICD coding) processing 100K+ charts/day on Cloud Run Jobs, Gemini, BigQuery, and Pub/Sub. Fixed recurring worker OOM and timeout failures in a Dataflow pipeline, cutting failures ~80% via file-handle cleanup and page-level parallelism. Own the data layer for a multi-tenant risk-adjustment platform on PostgreSQL, Python, and Cloud Run.',
+    technologies: ['GCP', 'Dataflow', 'BigQuery', 'Cloud Run', 'Python', 'FastAPI'],
     achievements: [
-      'Architecting CLARION, a multi-tenant clinical data platform, with schema contracts and SCD2 over 1M+ weekly records for 5+ downstream teams',
-      'Built a streaming CDA XML and ZIP/PDF to FHIR pipeline on Dataflow, cutting failures ~80% via per-page parallelism and file-handle lifecycle management',
-      'Designed a Map-Reduce NER inference pipeline across millions of pages, hybrid rule-based plus LLM, feeding BigQuery datasets for AI-assisted medical coding',
+      'Engineered a fault-tolerant pipeline targeting 100K+ charts/day with resumable stages and batching',
+      'Cut Dataflow pipeline failures ~80% through file-handle cleanup and per-page parallel processing',
+      'Ran HuggingFace NER across 16K documents (~4.4M pages) on Dataflow with shuffle-based partitioning',
     ],
   },
   {
     company: 'Mayo Clinic',
-    role: 'Data Science Intern, Biostatistics',
+    role: 'Data Engineer',
     location: 'Rochester, MN',
-    period: '2024 — 2025',
+    period: '2024 - 2025',
     image: getAssetPath('/MC.jpeg'),
     details:
       'Co-authored and published medspaCyV (PMC12374723), an open-source clinical NLP tool with a custom sentence tokenizer, sectionizer, and NER visualizer. Built an event-driven NLP microservice on Cloud Run and Firestore that turns clinical notes into structured assets.',
@@ -76,7 +76,7 @@ const experiences: Experience[] = [
     company: 'SpringML',
     role: 'Associate Data Engineer',
     location: 'Hyderabad, India',
-    period: '2021 — 2022',
+    period: '2021 - 2022',
     image: getAssetPath('/springML.png'),
     details:
       'Engineered a large-scale Apache Beam pipeline in Java on Dataflow processing 2M+ weekly records, fault-tolerant CDC pipelines with dbt, and a Cloud Run microservice orchestrating Document AI over 100K+ claim uploads. Authored Terraform IaC and Cloud Build CI/CD across the SDLC.',
@@ -94,7 +94,7 @@ const educations: Education[] = [
     institution: 'University of Arizona',
     degree: 'MS, Data Science',
     location: 'Tucson, AZ',
-    period: '2023 — 2025',
+    period: '2023 - 2025',
     gpa: '4.0 / 4.0',
     image: getAssetPath('/uofa.png'),
     details:
@@ -105,7 +105,7 @@ const educations: Education[] = [
     institution: 'IIT Patna',
     degree: 'BTech, Mechanical Engineering',
     location: 'Patna, India',
-    period: '2017 — 2021',
+    period: '2017 - 2021',
     gpa: '3.5 / 4.0',
     image: getAssetPath('/iitp.png'),
     details:
@@ -114,7 +114,7 @@ const educations: Education[] = [
   },
 ];
 
-// How I think — short, honest principles. Not a resume.
+// How I think - short, honest principles. Not a resume.
 const principles = [
   {
     head: 'Correctness first, cleverness second.',

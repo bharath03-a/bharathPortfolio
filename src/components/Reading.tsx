@@ -1,5 +1,5 @@
 /*
-  "Reading" — books on the shelf and on the desk. Update as the stack changes.
+  "Reading" - books on the shelf and on the desk. Update as the stack changes.
 */
 
 interface Book {
