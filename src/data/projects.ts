@@ -177,6 +177,7 @@ const projectItems: PortfolioProject[] = [
     challenges: 'Coding agents produce generic UI because taste lives in people\'s heads, not in anything an agent can query or verify.',
     solution: 'Capture taste as machine-readable picks with rationale and anti-patterns, then expose verification (contrast, tokens) as deterministic tools over MCP.',
     github: 'https://github.com/bharath03-a/uiux-taste-system',
+    featured: true,
   },
   {
     id: 'ayeayecaptain',
@@ -198,6 +199,7 @@ const projectItems: PortfolioProject[] = [
     github: 'https://github.com/bharath03-a/AyeAyeCaptain',
     liveUrl: 'https://bharath03-a.github.io/AyeAyeCaptain/',
     liveLabel: 'Docs',
+    featured: true,
   },
   {
     id: 'xla-recompile-lens',

@@ -3,8 +3,13 @@ import { useNavigate } from 'react-router-dom';
 import ProjectModal from './ProjectModal';
 import { featuredProjects, type PortfolioProject } from '@/data/projects';
 
+const INITIAL_VISIBLE = 5;
+
 const Projects = () => {
   const [selectedProject, setSelectedProject] = useState<PortfolioProject | null>(null);
+  const [showAll, setShowAll] = useState(false);
+  const hiddenCount = featuredProjects.length - INITIAL_VISIBLE;
+  const visibleProjects = showAll ? featuredProjects : featuredProjects.slice(0, INITIAL_VISIBLE);
   const navigate = useNavigate();
 
   return (
@@ -20,7 +25,7 @@ const Projects = () => {
       </header>
 
       <ul>
-        {featuredProjects.map((project, index) => (
+        {visibleProjects.map((project, index) => (
           <li key={project.id}>
             <button
               onClick={() => setSelectedProject(project)}
@@ -57,6 +62,16 @@ const Projects = () => {
           </li>
         ))}
       </ul>
+
+      {hiddenCount > 0 && (
+        <button
+          onClick={() => setShowAll((prev) => !prev)}
+          aria-expanded={showAll}
+          className="link-underline mt-8 font-mono text-[13px] text-ink-soft hover:text-ink"
+        >
+          {showAll ? '− show less' : `+ ${hiddenCount} more`}
+        </button>
+      )}
 
       {selectedProject && (
         <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />
