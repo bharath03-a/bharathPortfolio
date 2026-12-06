@@ -28,12 +28,12 @@ const Hero = () => {
             <span className="flex items-center gap-1.5 text-green">
               <span className="h-1.5 w-1.5 rounded-full bg-green" /> currently
             </span>
-            <span className="text-ink">Data Engineer III</span>
+            <span className="text-ink">Software Engineer III, Data</span>
             <span className="text-ink-faint">@ Centauri Health Solutions</span>
           </button>
 
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-ink-soft">
-            Four years moving healthcare and financial data across GCP at scale.
+            4+ years building production AI systems on strong data infrastructure across healthcare and finance.
             Now I spend my evenings further down the stack: schedulers, consensus,
             write-ahead logs, rate limiters, mostly in Rust, because I want to
             understand the machinery I&apos;ve been standing on.

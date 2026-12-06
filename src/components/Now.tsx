@@ -16,9 +16,9 @@ const threads: Thread[] = [
     href: 'https://github.com/bharath03-a/GitCortex',
   },
   {
-    title: 'Building TraceCast',
-    note: 'Demo-as-code: write a YAML script, get a reproducible terminal and browser demo. CI-native, regenerated automatically, and drivable by an MCP server.',
-    href: 'https://github.com/bharath03-a/TraceCast',
+    title: 'Building the UI/UX Taste System',
+    note: 'Turning design taste into tooling coding agents can use: an interactive Taste Lab, a local design MCP server, and a deterministic WCAG/APCA contrast linter.',
+    href: 'https://github.com/bharath03-a/uiux-taste-system',
   },
   {
     title: 'Learning ML systems',
@@ -33,7 +33,7 @@ const Now = () => {
       <div className="mx-auto max-w-5xl px-5 py-20 md:px-8 md:py-28">
         <div className="mb-10 flex items-baseline justify-between border-b border-rule pb-4">
           <h2 className="font-mono text-sm tracking-wider text-ink-faint">// now</h2>
-          <span className="font-mono text-sm text-accent-2">mid 2026</span>
+          <span className="font-mono text-sm text-accent-2">late 2026</span>
         </div>
 
         <ol>
