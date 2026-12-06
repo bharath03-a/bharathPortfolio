@@ -46,12 +46,12 @@ const Navigation = () => {
           aria-label="Home"
         >
           <Monogram size={28} />
-          <span className="font-mono text-sm font-medium tracking-tight text-ink">
+          <span className="hidden font-mono text-sm font-medium tracking-tight text-ink sm:inline">
             bharath.velamala
           </span>
         </button>
 
-        <div className="flex items-center gap-5 md:gap-7">
+        <div className="flex items-center gap-4 sm:gap-5 md:gap-7">
           {links.map(({ label, action }) => (
             <button
               key={label}
