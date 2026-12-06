@@ -1,5 +1,6 @@
 import { getAssetPath } from '@/utils/pathUtils';
 
+const GITCORTEX_URL = 'https://bharath03-a.github.io/GitCortex/';
 const RESUME_URL = getAssetPath('/Bharath_Velamala_Resume_FDE.pdf');
 
 const Hero = () => {
@@ -31,6 +32,18 @@ const Hero = () => {
             <span className="text-ink">Software Engineer III, Data</span>
             <span className="text-ink-faint">@ Centauri Health Solutions</span>
           </button>
+
+          <a
+            href={GITCORTEX_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group mt-3 flex w-fit items-center gap-2.5 border border-rule bg-paper-deep/40 px-4 py-2 font-mono text-[13px] transition-colors hover:border-accent"
+          >
+            <span className="text-accent">▸ building</span>
+            <span className="text-ink">GitCortex</span>
+            <span className="hidden text-ink-faint sm:inline">code knowledge graph for AI agents</span>
+            <span className="text-ink-faint transition-transform group-hover:translate-x-0.5">↗</span>
+          </a>
 
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-ink-soft">
             4+ years building production AI systems on strong data infrastructure across healthcare and finance.
