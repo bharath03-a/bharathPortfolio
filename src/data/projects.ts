@@ -71,7 +71,7 @@ const projectItems: PortfolioProject[] = [
     description: 'Demo-as-code: a YAML script becomes a reproducible terminal and browser demo, regenerated in CI and drivable by agents.',
     icon: Workflow,
     category: 'AI',
-    sortRank: 15,
+    sortRank: 27,
     tech: ['TypeScript', 'Node.js', 'MCP', 'CI', 'Playwright', 'YAML'],
     fullDescription: 'TraceCast turns a YAML script into a reproducible demo that combines terminal and browser interactions, records it as video or GIF, regenerates it automatically in CI when the product changes, and exposes an MCP server so coding assistants can generate scripts and repair demos that break.',
     features: [
